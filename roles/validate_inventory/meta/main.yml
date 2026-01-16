@@ -1,0 +1,7 @@
+---
+dependencies:
+- role: kubespray_defaults
+galaxy_info:
+  description: Role validate_inventory (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

@@ -1,0 +1,7 @@
+---
+dependencies:
+- role: network_plugin/cni
+galaxy_info:
+  description: Role kube_router (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

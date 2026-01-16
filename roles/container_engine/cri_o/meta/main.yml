@@ -1,0 +1,8 @@
+---
+dependencies:
+- role: container-engine/crictl
+- role: container-engine/skopeo
+galaxy_info:
+  description: Role cri_o (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

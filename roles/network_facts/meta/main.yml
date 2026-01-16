@@ -1,0 +1,7 @@
+---
+dependencies:
+- role: kubespray_defaults
+galaxy_info:
+  description: Role network_facts (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

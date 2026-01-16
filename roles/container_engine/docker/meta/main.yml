@@ -1,0 +1,7 @@
+---
+dependencies:
+- role: container-engine/containerd-common
+galaxy_info:
+  description: Role docker (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

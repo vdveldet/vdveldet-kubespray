@@ -1,0 +1,12 @@
+---
+dependencies:
+- role: policy_controller/calico
+  when:
+  - kube_network_plugin in ['calico']
+  - enable_network_policy
+  tags:
+  - policy-controller
+galaxy_info:
+  description: Role policy_controller (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

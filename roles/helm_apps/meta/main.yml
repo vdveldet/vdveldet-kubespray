@@ -1,0 +1,7 @@
+---
+dependencies:
+- role: kubernetes-apps/helm
+galaxy_info:
+  description: Role helm_apps (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

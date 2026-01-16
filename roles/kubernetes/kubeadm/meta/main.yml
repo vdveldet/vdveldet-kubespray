@@ -1,0 +1,7 @@
+---
+dependencies:
+- role: kubernetes/kubeadm_common
+galaxy_info:
+  description: Role kubeadm (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'

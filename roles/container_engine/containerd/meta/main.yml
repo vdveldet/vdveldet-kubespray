@@ -1,0 +1,10 @@
+---
+dependencies:
+- role: container-engine/containerd-common
+- role: container-engine/runc
+- role: container-engine/crictl
+- role: container-engine/nerdctl
+galaxy_info:
+  description: Role containerd (auto-fixed for Galaxy import)
+  standalone: false
+  min_ansible_version: '2.14'
